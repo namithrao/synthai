@@ -1,0 +1,35 @@
+# --- Frontend (Streamlit) ---
+streamlit
+pydeck
+watchdog
+
+# --- Core Framework ---
+fastapi>=0.115.2
+uvicorn[standard]>=0.30.0
+pydantic>=2.9.2
+pydantic-settings>=2.2.1
+python-multipart
+
+# --- AI & NLP ---
+# Scispacy requires numpy < 2.0
+numpy<2.0.0
+spacy==3.7.5
+scispacy==0.6.2
+# Using the large model for better extraction accuracy in Track 1
+https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_core_sci_lg-0.5.4.tar.gz
+transformers
+accelerate
+
+# --- LLM Providers ---
+google-genai
+anthropic>=0.39.0
+openai>=1.12.0
+
+# --- Graph & Data ---
+networkx
+pandas
+requests
+scipy
+python-dotenv
+PyMuPDF  # For PDF extraction
+umls-python-client
